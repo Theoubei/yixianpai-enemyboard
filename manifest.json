@@ -1,0 +1,15 @@
+{
+  "id": "com.cuanbei.enemyboard",
+  "name": "对手牌谱",
+  "version": "0.6.0",
+  "author": "Cuanbei",
+  "description": "只读记录对局中各对手历轮摆牌与境界/命元/修为/血限关键数值，以单次剥离原版 CardItem 视觉模板 + 固定虚拟滚动池还原 100% 原版 1/2/3 级卡面与毫秒级零卡顿切换，支持头像对手栏、悬停放大、右键看原版大图及危险牌预警。",
+  "sdkVersion": ">=1.0.0 <2.0.0",
+  "entry": "plugins/EnemyBoard.dll",
+  "entryType": "EnemyBoard.EnemyBoardMod",
+  "provides": {
+    "hotkeys": [
+      "Ctrl+Shift+H"
+    ]
+  }
+}
