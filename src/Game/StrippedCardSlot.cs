@@ -146,7 +146,7 @@ namespace EnemyBoard.Game
             _template = null;
             if (_holder != null)
             {
-                try { ProjectUtils.ReleaseAddressableInstances(_holder.transform, null); } catch (Exception) { }
+                try { ProjectUtils.ReleaseAddressableInstances(_holder.transform, null, detach: true); } catch (Exception) { }
                 try { UnityEngine.Object.Destroy(_holder); } catch (Exception) { }
                 _holder = null;
             }
